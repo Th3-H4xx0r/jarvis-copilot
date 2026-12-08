@@ -26,6 +26,8 @@ It is built for everyday things first: planning a trip, the morning briefing, a 
 
 It is a fork of [Hermes Agent](https://github.com/NousResearch/hermes-agent), so everything Hermes does (skills, cron jobs, memory, the messaging gateway, the tool system) still works. This repo adds the voice assistant, the native apps, the device and wearable layer, and the agent tracking.
 
+> **Note:** the code in this repository is an older snapshot from 2026-11-24. Some of what this page describes is newer and is not in it yet.
+
 <p align="center">
   <img src="docs/readme/web-chat.png" alt="The web chat planning a Kyoto trip: calendar and web lookups, a four-day plan in a table, and an offer to text it that shows the message first" width="100%">
 </p>
